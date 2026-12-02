@@ -1,0 +1,28 @@
+{
+  "name": "hospital-v2",
+  "version": "1.0.0",
+  "description": "this is the hospital management system for the ices bootcamp",
+  "homepage": "https://github.com/Sunilbadu/hospital_management_system-v2-#readme",
+  "bugs": {
+    "url": "https://github.com/Sunilbadu/hospital_management_system-v2-/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sunilbadu/hospital_management_system-v2-.git"
+  },
+  "license": "ISC",
+  "author": "sunil datta badu",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev" : "nodemon src/index.js"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongoose": "^9.13.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
