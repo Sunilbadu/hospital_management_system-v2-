@@ -14,3 +14,5 @@ const adminSchema = new Schema ({
         index: true,
     }
 }, {timestamps : true})
+
+export const admin = mongoose.model("Admin" , adminSchema)
