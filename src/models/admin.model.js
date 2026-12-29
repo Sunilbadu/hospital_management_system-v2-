@@ -8,7 +8,7 @@ const adminSchema = new Schema ({
         index: true,
     },
     password :{
-          type : String,
+        type : String,
         required : true,
         trim: true,
         index: true,
