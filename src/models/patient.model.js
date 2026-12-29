@@ -28,6 +28,11 @@ const patientSchema = new Schema ({
         index: true,
 
     },
+    doctor:{
+        type: Schema.Types.ObjectId,
+        ref:"Doctor"
+    },
+
     problem:{
          type : String,
         required : true,

@@ -13,12 +13,11 @@ const connectDB = async ()=>{
         await mongoose.connect(`${process.env.MONGODB_URI}/${DB_NAME}`)
         console.log("mongodb connection sucessful...!!!")
         console.log(`${DB_NAME} connection sucessful`)
-        console.log("Mongo URI:", process.env.MONGODB_URI);
     } catch (error) {
-        console.log("error:",error)
-        console.log("Mongo URI:", process.env.MONGODB_URI);
-        process.exit(1)
+        console.error("MongoDB connection failed:", error.message);
+        throw error;
     }
 }
 
 export default connectDB
+    
